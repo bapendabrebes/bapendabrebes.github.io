@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.bapendabrebes.bsmart",
+    "sha256_cert_fingerprints": ["66:A9:15:4B:83:57:0C:F6:92:A1:7E:94:5C:D6:05:D3:19:BA:E8:8E:AF:EB:2E:3E:F1:03:8A:09:31:4B:CD:22"]
+  }
+}]
